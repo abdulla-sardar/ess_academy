@@ -202,7 +202,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         child: ListView(
           padding: EdgeInsets.zero,
           children: [
-            // Header — سماء حيّة حسب الوقت 🌤️ (شمس/قمر/نجوم/غيوم)
+            // Header background changes with time of day (sun/moon/stars/clouds)
             ClipRRect(
               borderRadius: const BorderRadius.vertical(bottom: Radius.circular(28)),
               child: Stack(children: [
