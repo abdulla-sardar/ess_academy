@@ -2,9 +2,11 @@
 
 A full-featured educational platform for 12th-grade students following the Arabic curriculum in the Kurdistan Region — built for the "Elegant Senior Students" learning community. Flutter + Firebase, with student, teacher, and admin roles.
 
-## 📱 Screenshot
+## 📱 Screenshots
 
-<img src="screenshots/login.png" width="280" alt="ESS Academy login screen" />
+| Login | Home Dashboard | Leaderboard | Profile |
+|:---:|:---:|:---:|:---:|
+| ![Login](screenshots/login.png) | ![Home](screenshots/home_dashboard.png) | ![Leaderboard](screenshots/leaderboard.png) | ![Profile](screenshots/profile.png) |
 
 ## ✨ Features
 
