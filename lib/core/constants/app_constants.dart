@@ -1,0 +1,30 @@
+class AppConstants {
+  AppConstants._();
+  static const String appName = 'ESS Academy';
+  static const String appVersion = '1.0.0';
+  static const String keyIsLoggedIn = 'is_logged_in';
+  static const String keyUserRole = 'user_role';
+  static const String keyUserId = 'user_id';
+  static const String keyUserName = 'user_name';
+  static const String keyUserEmail = 'user_email';
+  static const String keyUserAvatar = 'user_avatar';
+  static const String keyDarkMode = 'dark_mode';
+  static const String roleStudent = 'student';
+  static const String roleTeacher = 'teacher';
+  static const String roleAdmin = 'admin';
+  static const String imagesPath = 'assets/images/';
+  static const String iconsPath = 'assets/icons/';
+  static const String animationsPath = 'assets/animations/';
+  static const Duration animFast = Duration(milliseconds: 200);
+  static const Duration animNormal = Duration(milliseconds: 350);
+  static const Duration animSlow = Duration(milliseconds: 500);
+  static const double paddingXS = 4.0;
+  static const double paddingSM = 8.0;
+  static const double paddingMD = 16.0;
+  static const double paddingLG = 24.0;
+  static const double paddingXL = 32.0;
+  static const double radiusSM = 8.0;
+  static const double radiusMD = 12.0;
+  static const double radiusLG = 16.0;
+  static const double radiusXL = 24.0;
+}

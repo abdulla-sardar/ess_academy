@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "12864493328",
+    "project_id": "ess-academy",
+    "storage_bucket": "ess-academy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12864493328:android:3b639d4da4c58ccd96b795",
+        "android_client_info": {
+          "package_name": "com.example.ess_academy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "12864493328-q9rh5cpgnduvhktjvgkq21ltt5gnhr6a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ess_academy",
+            "certificate_hash": "cba7e504e127a22e8078c40389db6f5463966854"
+          }
+        },
+        {
+          "client_id": "12864493328-lqs41ifcm2ml8katiqob3pqoookraj7u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQdmRNfaS-g9h3vURfh06cHPSws_HXIlA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "12864493328-lqs41ifcm2ml8katiqob3pqoookraj7u.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "12864493328-ch208m08akgn82rsgve4dr4f0qu5qria.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.essAcademy"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

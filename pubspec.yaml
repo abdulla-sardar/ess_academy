@@ -1,0 +1,76 @@
+name: ess_academy
+description: ESS Academy - Elegant Senior Students Learning Platform
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # UI
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  fl_chart: ^0.66.2
+  lottie: ^3.0.0
+  percent_indicator: ^4.2.3
+  smooth_page_indicator: ^1.1.0
+
+  # Video & PDF
+  chewie: ^1.7.4
+  video_player: ^2.8.2
+
+  # Storage & Network
+  shared_preferences: ^2.2.2
+  dio: ^5.4.0
+  path_provider: ^2.1.2
+  connectivity_plus: ^5.0.2
+
+  # Features
+  flutter_local_notifications: ^17.0.0
+  image_picker: ^1.0.7
+  share_plus: ^7.2.2
+  url_launcher: ^6.2.4
+  intl: ^0.19.0
+  timeago: ^3.6.0
+
+  cupertino_icons: ^1.0.6
+  flutter_pdfview: 1.4.4
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  firebase_storage: ^13.1.0
+  file_picker: 8.1.7
+  firebase_messaging: ^16.2.0
+  package_info_plus: ^9.0.1
+  google_sign_in: ^7.2.0
+  cloud_functions: ^6.2.0
+  wakelock_plus: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600

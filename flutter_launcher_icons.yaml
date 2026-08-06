@@ -1,0 +1,10 @@
+# إعداد أيقونة ESS Academy
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+  # الأيقونة التكيّفية (أندرويد 8+) — تتطابق مع كل الأشكال
+  adaptive_icon_background: "#F0F3F7"
+  adaptive_icon_foreground: "assets/icon_foreground.png"
+  remove_alpha_ios: true
